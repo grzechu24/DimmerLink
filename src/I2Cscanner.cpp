@@ -5,6 +5,10 @@
 // i2c_scanner
 //
 // Modified from https://playground.arduino.cc/Main/I2cScanner/
+//
+// Arduino Nano:
+// A4 - SDA
+// A5 - SCL
 // --------------------------------------
 
 #include <Arduino.h>
